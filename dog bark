@@ -1,0 +1,17 @@
+class Dog {
+ public void bark() {
+ System.out.println("Dog makes a sound - barking");
+ }
+}
+class Puppy extends Dog {
+ @Override
+ public void bark() {
+ System.out.println("Puppy barks");
+ }
+}
+public class MainApp {
+ public static void main(String[] args) {
+ Dog myDog = new Puppy(); // Parent reference, child object
+ myDog.bark(); 
+ }
+}
